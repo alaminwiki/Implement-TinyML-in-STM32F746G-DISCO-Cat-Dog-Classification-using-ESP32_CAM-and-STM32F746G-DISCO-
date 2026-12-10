@@ -1,8 +1,8 @@
-# Implement-TinyML-in-STM32F746G-DISCO-Cat-Dog-Classification-using-ESP32_CAM-and-STM32F746G-DISCO-
 
+Project Demostration Video : https://youtu.be/k_eWJdKfDL8 
+STM32CUBEIDE & X-CUBE-AI configuration Video : https://youtu.be/bBSJ_-T6jJU
 
-Project Video : https://youtu.be/k_eWJdKfDL8 
-
+# Cat vs. Dog Classification on STM32F746G-DISCO with ESP32-CAM (TinyML / X-CUBE-AI)
 
 <img width="1481" height="823" alt="Screenshot 2026-12-10 090330" src="https://github.com/user-attachments/assets/8c0d2f9e-fa40-4897-97a7-d264f79a2951" />
 
@@ -14,7 +14,7 @@ Project Video : https://youtu.be/k_eWJdKfDL8
 <img width="1558" height="810" alt="Screenshot 2026-12-10 090526" src="https://github.com/user-attachments/assets/ba64282d-fdcb-41a9-a72a-3448216926ff" />
 
 
-# Cat vs. Dog Classification on STM32F746G-DISCO with ESP32-CAM (TinyML / X-CUBE-AI)
+
 
 An end-to-end **TinyML / Edge AI** project  that trains a custom lightweight Convolutional Neural Network (CNN) in TensorFlow/Keras, applies **Full INT8 Post-Training Quantization**, and deploys it onto an **STM32F746G-DISCO** (ARM Cortex-M7 @ 216 MHz) paired with an **ESP32-CAM**.
 
