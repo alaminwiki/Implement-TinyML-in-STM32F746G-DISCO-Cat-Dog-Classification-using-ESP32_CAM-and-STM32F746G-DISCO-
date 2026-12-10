@@ -64,7 +64,7 @@ Trained on Google Colab (T4 GPU) using **TensorFlow 2.21.0** on the `cats_vs_dog
 - **Camera Module:** ESP32-CAM
 - **Display:** Onboard 4.3" 480×272 RGB LCD-TFT (`RK043FN48H-CT672B`)
 - **External Memory & Storage:** FMC SDRAM (`MT48LC4M32B2B5-6A`) + MicroSD slot (`PC13` detect)
-- **Serial Interfaces:** `USART1` (ST-LINK Virtual COM Port) & `USART6` (`PC6`/`PC7` Arduino TX/RX)
+- **Serial Interfaces:** `USART1` (ST-LINK Virtual COM Port) & `USART6` (`PC6`/`PC7`)
 
 ### Software & Middleware
 - **ML Training:** Python 3, TensorFlow 2.21.0, TensorFlow Datasets, Google Colab (T4 GPU)
